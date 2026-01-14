@@ -1,0 +1,320 @@
+[
+  {
+    "name": "Meta Ads Management – Pro Shine Detailing (1 Year - Ongoing)",
+    "desc": "Planned, executed, and optimized Meta ad campaigns for Paint Protection Film (PPF) and car wash services across Lahore, Islamabad, Rawalpindi, Sialkot, and Gujranwala. Delivered a consistent stream of high-quality leads and increased monthly service bookings.",
+    "image": "psd",
+    "category": "meta",
+    "links": {}
+  },
+  {
+    "name": "Meta Ads Management – Expert Detailing (1 Year - Ongoing)",
+    "desc": "Managed Meta advertising for premium car detailing and PPF services, mirroring the success strategies used for Pro Shine Detailing. Generated steady lead flow and improved brand recognition in competitive local markets.",
+    "image": "ed",
+    "category": "meta",
+    "links": {}
+  },
+  {
+    "name": "Meta Ads Management – AJ Kee Pakaiye (3 Months - Ongoing)",
+    "desc": "Managed targeted Meta campaigns for a fruit & vegetable home delivery business in Lahore, improving brand reach and driving a measurable increase in weekly orders.",
+    "image": "akp",
+    "category": "meta",
+    "links": {}
+  },
+  {
+    "name": "Meta Ads Management – Lahore Car Wash (5 Months - Ongoing)",
+    "desc": "Created and optimized digital ad funnels for car wash & detailing services, achieving a higher conversion rate and significant growth in repeat customers.",
+    "image": "lcw",
+    "category": "meta",
+    "links": {}
+  },
+  {
+    "name": "Meta Ads Management – Master Car Wash (1.5 Years)",
+    "desc": "Directed long-term paid advertising campaigns for a premium car wash & detailing brand, enhancing brand visibility and maintaining a steady pipeline of customer inquiries.",
+    "image": "mcw",
+    "category": "meta",
+    "links": {}
+  },
+  {
+    "name": "Sustainable Product Campaign – Sophia Thompson (UK, 2024)",
+    "desc": "Developed and executed a social media strategy for eco-friendly products, achieving a 45% increase in engagement and 25% growth in sales.",
+    "image": "p28",
+    "category": "meta",
+    "links": {}
+  },
+  {
+    "name": "Pet Care Awareness – Liam Martinez (Germany, 2024)",
+    "desc": "Launched an educational social media campaign promoting responsible pet care, generating 400+ qualified inquiries and increasing page visits by 50%.",
+    "image": "p29",
+    "category": "meta",
+    "links": {}
+  },
+  {
+    "name": "Wellness Program Awareness – Emma Dubois (France, 2023)",
+    "desc": "Rolled out a digital health initiative that boosted website traffic by 250% and strengthened community engagement through targeted content.",
+    "image": "p30",
+    "category": "meta",
+    "links": {}
+  },
+  {
+    "name": "Social Media Fitness Challenge – James O’Connor (Ireland, 2023)",
+    "desc": "Designed and managed a 30-day fitness challenge campaign, increasing participation by 60% and elevating brand engagement across platforms.",
+    "image": "p31",
+    "category": "meta",
+    "links": {}
+  },
+  {
+    "name": "Recipe Sharing Contest – Olivia Fischer (Netherlands, 2023)",
+    "desc": "Led a user-generated content campaign for a baking brand, increasing Instagram followers by 35% and post interaction rates significantly.",
+    "image": "p32",
+    "category": "meta",
+    "links": {}
+  },
+  {
+    "name": "Creative Workshops Promotion – Lucas Muller (Switzerland, 2024)",
+    "desc": "Delivered a social media strategy for online art workshops, resulting in a 30% increase in sign-ups and 50% boost in engagement.",
+    "image": "p33",
+    "category": "meta",
+    "links": {}
+  },
+  {
+    "name": "Sarah Nelson (USA - Fitness Trainer) - Instagram Growth",
+    "desc": "Provided Instagram growth services to David Young (USA Music Producer), boosting followers by 60%, increasing engagement and watch time, leading to monetization opportunities.",
+    "image": "p1",
+    "category": "insta",
+    "links": {}
+  },
+  {
+    "name": "David Young (USA - Music Producer) - Youtube Boost",
+    "desc": "Delivered Youtube growth services, increasing Subscribers by 60% and engagement, resulting in profitable outcomes and enhanced brand visibility.",
+    "image": "p2",
+    "category": "instagram",
+    "links": {
+      "view": "https://www.google.com/search?q=David+Young+Music+YouTube"
+    }
+  },
+  {
+    "name": "Olivia Walker (USA - Beauty Blogger) - Google Ads",
+    "desc": "Optimized Google Ads for Olivia Walker’s beauty brand, driving a 45% TikTok follower boost and 200k+ viral views, enhancing engagement and monetization.",
+    "image": "p3",
+    "category": "socialmedia",
+    "links": {
+      "view": "https://www.google.com/search?q=Olivia+Walker+Beauty+TikTok"
+    }
+  },
+  {
+    "name": "Mia Brown (Germany - Personal Trainer) - Meta Ads",
+    "desc": "Optimized Meta Ads for Mia Brown’s personal training brand, boosting engagement by 40% and TikTok followers by 35%, driving brand collaborations and sales.",
+    "image": "p4",
+    "category": "google",
+    "links": {
+      "view": "https://www.google.com/search?q=Mia+Brown+Trainer+Instagram"
+    }
+  },
+  {
+    "name": "Jack Wilson (USA - Fitness Inf.) - Insta/TikTok Boost",
+    "desc": "Boosted TikTok followers by 50% and video views by 45%, securing sponsorships and enhancing monetization opportunities.",
+    "image": "p5",
+    "category": "socialmedia",
+    "links": {
+      "view": "https://www.google.com/search?q=Jack+Wilson+Fitness+TikTok"
+    }
+  },
+  {
+    "name": "Chloe Green (UK - Yoga Instructor) - YouTube Growth",
+    "desc": "Increased YouTube watch time by 45% and subscribers by 50%, securing wellness partnerships and driving revenue growth.",
+    "image": "p6",
+    "category": "socialmedia",
+    "links": {
+      "view": "https://www.google.com/search?q=Chloe+Green+Yoga+YouTube"
+    }
+  },
+  {
+    "name": "Emily Carter (UK - Beauty Influencer) - TikTok Growth",
+    "desc": "Launched TikTok and Instagram growth campaigns, increasing TikTok followers by 55% and Instagram by 35%, leading to brand deals and monetization.",
+    "image": "p7",
+    "category": "socialmedia",
+    "links": {
+      "view": "https://www.google.com/search?q=Emily+Carter+Beauty+Influencer"
+    }
+  },
+  {
+    "name": "Ethan Lewis (USA - Gamer) - X/Twitter Boost",
+    "desc": "Increased X/Twitter followers by 50% and watch time by 35%, securing gaming sponsorships and boosting revenue.",
+    "image": "p8",
+    "category": "socialmedia",
+    "links": {
+      "view": "https://www.google.com/search?q=Ethan+Lewis+Twitch"
+    }
+  },
+  {
+    "name": "Natalie King (Dubai - Influencer) - Instagram Boost",
+    "desc": "Grew Instagram followers by 40% and story engagement by 45%, leading to brand collaborations and increased sales.",
+    "image": "p9",
+    "category": "socialmedia",
+    "links": {
+      "view": "https://www.google.com/search?q=Natalie+King+Fashion+Influencer"
+    }
+  },
+  {
+    "name": "Isabella Thompson (USA - Dancer) - TikTok Growth",
+    "desc": "Boosted TikTok followers by 60% and created viral dance challenges, driving monetization and brand partnerships.",
+    "image": "p10",
+    "category": "socialmedia",
+    "links": {
+      "view": "https://www.google.com/search?q=Isabella+Thompson+Dancer+TikTok"
+    }
+  },
+  {
+    "name": "Sophia Martinez (Spain - E-commerce) - YouTube Watchtime",
+    "desc": "Increased Youtube watchtime by 30% through targeted marketing and SEO, boosting profile ranking and driving sales.",
+    "image": "p11",
+    "category": "socialmedia",
+    "links": {
+      "view": "https://www.google.com/search?q=Instagram+Growth+Ecommerce"
+    }
+  },
+  {
+    "name": "Emma Johnson (Canada - Digital Marketer) - Instagram Ads",
+    "desc": "Ran successful Instagram ad campaigns, increasing sales by 40% through engaging visuals and optimized targeting.",
+    "image": "p12",
+    "category": "socialmedia",
+    "links": {
+      "view": "https://www.google.com/search?q=Facebook+Ads+Digital+Products"
+    }
+  },
+  {
+    "name": "Ava Wilson (Australia - Fashion Influencer) - FB Page Growth",
+    "desc": "Developed viral Facebook content, boosting followers by 50K+ in 2 months and driving monetization opportunities.",
+    "image": "p13",
+    "category": "socialmedia",
+    "links": {
+      "view": "https://www.google.com/search?q=TikTok+Fashion+Influencer"
+    }
+  },
+  {
+    "name": "Mia Garcia (Mexico - Tech Influencer) - Insta Growth",
+    "desc": "Grew Insta Followers by 60% in 4 months through SEO and optimization, increasing reach and revenue.",
+    "image": "p14",
+    "category": "socialmedia",
+    "links": {
+      "view": "https://www.google.com/search?q=YouTube+Tech+Brand"
+    }
+  },
+  {
+    "name": "Charlotte Brown (UK - Educator) - Twitter Campaigns",
+    "desc": "Enhanced Twitter engagement by 25% with polls and giveaways, attracting new leads and driving course sales.",
+    "image": "p15",
+    "category": "socialmedia",
+    "links": {
+      "view": "https://www.google.com/search?q=Twitter+Campaigns+Online+Course"
+    }
+  },
+  {
+    "name": "Amelia Davis (USA - Freelancer) - Telegram Growth",
+    "desc": "Grew Telegram community by 1K+ members in 3 weeks, fostering engagement and driving monetization opportunities.",
+    "image": "p16",
+    "category": "socialmedia",
+    "links": {
+      "view": "https://www.google.com/search?q=Telegram+Freelancers+Network"
+    }
+  },
+  {
+    "name": "Harper Martinez (Spain - E-commerce Specialist) - Social Media Strategy",
+    "desc": "Developed a social media strategy, increasing online store sales by 50% through Instagram and Facebook campaigns.",
+    "image": "p17",
+    "category": "socialmedia",
+    "links": {
+      "view": "https://www.google.com/search?q=Online+Store+Social+Media+Ecommerce"
+    }
+  },
+  {
+    "name": "Evelyn Wilson (Germany - Business Owner) - LinkedIn Growth",
+    "desc": "Optimized LinkedIn profiles, driving organic leads and enhancing monetization through content and SEO strategies.",
+    "image": "p18",
+    "category": "socialmedia",
+    "links": {
+      "view": "https://www.google.com/search?q=LinkedIn+Profile+Optimization+Business"
+    }
+  },
+  {
+    "name": "Abigail Taylor (Canada - Local Business Owner) - YT Subscribers",
+    "desc": "Increased YouTube subscribers for Abigail Taylor’s local business through Instagram ads, driving 30% more foot traffic, online engagement, and local sales.",
+    "image": "p19",
+    "category": "socialmedia",
+    "links": {
+      "view": "https://www.google.com/search?q=Instagram+Ads+Local+Business"
+    }
+  },
+  {
+    "name": "Ella Anderson (USA - Lifestyle Influencer) - Pinterest Marketing",
+    "desc": "Increased website traffic by 40% through Pinterest marketing, focusing on visually engaging pins and driving sales.",
+    "image": "p20",
+    "category": "socialmedia",
+    "links": {
+      "view": "https://www.google.com/search?q=Pinterest+Marketing+Lifestyle+Brand"
+    }
+  },
+  {
+    "name": "Scarlett Lee (Pakistan - Digital Marketer) - Facebook Boost",
+    "desc": "Ranked Facebook Page on Google's first page, increasing organic traffic by 35% and driving monetization.",
+    "image": "p21",
+    "category": "socialmedia",
+    "links": {
+      "view": "https://www.google.com/search?q=SEO+For+YouTube+Channel"
+    }
+  },
+  {
+    "name": "Grace Evans (UK - Tech Marketer) - Google Ads",
+    "desc": "Executed Google ad campaigns, increasing leads by 20% and enhancing brand awareness for a tech brand.",
+    "image": "p22",
+    "category": "socialmedia",
+    "links": {
+      "view": "https://www.google.com/search?q=Twitter+Ads+Lead+Generation"
+    }
+  },
+  {
+    "name": "Lily Roberts (USA - Non-Profit Manager) - Insta Ads",
+    "desc": "Developed Instagram ads strategy, increasing donations by 25% and expanding social media reach for a non-profit.",
+    "image": "p23",
+    "category": "socialmedia",
+    "links": {
+      "view": "https://www.google.com/search?q=Facebook+Ads+Nonprofit+Organization"
+    }
+  },
+  {
+    "name": "Zoe Hernandez (Mexico - Entertainer) - Insta & Tiktok Ads",
+    "desc": "Executed Snapchat ad campaigns, increasing app downloads by 40% for an entertainment brand, driving monetization.",
+    "image": "p24",
+    "category": "socialmedia",
+    "links": {
+      "view": "https://www.google.com/search?q=Snapchat+Ads+Youth+Campaign"
+    }
+  },
+  {
+    "name": "Hannah Khan (Pakistan - Social Media Manager) - Snapchat Ads",
+    "desc": "Executed Snapchat ad campaigns, increasing app downloads by 40% for an entertainment brand, driving monetization.",
+    "image": "p25",
+    "category": "socialmedia",
+    "links": {
+      "view": "https://www.google.com/search?q=Snapchat+Ads+Youth+Campaign"
+    }
+  },
+  {
+    "name": "Nora Ahmed (Dubai - Digital Marketer) - TikTok Ads",
+    "desc": "Executed TikTok ad campaigns, increasing app downloads by 40% for an entertainment brand, driving monetization.",
+    "image": "p26",
+    "category": "socialmedia",
+    "links": {
+      "view": "https://www.google.com/search?q=Snapchat+Ads+Youth+Campaign"
+    }
+  },
+  {
+    "name": "Layla Ali (Pakistan - Social Media Expert) - Instagram Boost",
+    "desc": "Boosted Instagram for Layla Ali through Snapchat ads, increasing app downloads by 40% for an entertainment brand and driving monetization.",
+    "image": "p27",
+    "category": "socialmedia",
+    "links": {
+      "view": "https://www.google.com/search?q=Snapchat+Ads+Youth+Campaign"
+    }
+  }
+]

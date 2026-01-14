@@ -1,0 +1,74 @@
+[
+    {
+        "name": "Facebook Advertising",
+        "icon": "https://img.icons8.com/fluency/48/facebook-new.png"
+    },
+    {
+        "name": "Instagram Marketing",
+        "icon": "https://img.icons8.com/fluency/48/instagram-new.png"
+    },
+    {
+        "name": "Twitter Marketing",
+        "icon": "https://img.icons8.com/ios-filled/50/FFFFFF/twitterx--v1.png"
+    },
+    {
+        "name": "LinkedIn Marketing",
+        "icon": "https://img.icons8.com/color/48/linkedin.png"
+    },
+    {
+        "name": "TikTok Pro Marketing",
+        "icon": "https://img.icons8.com/color/48/tiktok.png"
+    },
+    {
+        "name": "YouTube Watchtime",
+        "icon": "https://img.icons8.com/color/48/youtube-play.png"
+    },
+    {
+        "name": "Snapchat Engagment",
+        "icon": "https://img.icons8.com/color/48/snapchat.png"
+    },
+    {
+        "name": "Reddit Marketing",
+        "icon": "https://img.icons8.com/color/48/reddit.png"
+    },
+    {
+        "name": "Google Ads Boost",
+        "icon": "https://img.icons8.com/color/48/google-ads.png"
+    },
+    {
+        "name": "Content Strategy",
+        "icon": "https://img.icons8.com/color/48/content.png"
+    },
+    {
+        "name": "Digital Campaigns",
+        "icon": "https://img.icons8.com/fluency/48/post-ads.png"
+    },
+    {
+        "name": "SEO",
+        "icon": "https://img.icons8.com/fluency/48/positive-dynamic.png"
+    },
+    {
+        "name": "Email Marketing",
+        "icon": "https://img.icons8.com/fluency/48/email-open.png"
+    },
+    {
+        "name": "Affiliate Network",
+        "icon": "https://img.icons8.com/fluency/48/customer-insight.png"
+    },
+    {
+        "name": "Influencer Marketing",
+        "icon": "https://img.icons8.com/fluency/48/popular-woman.png"
+    },
+    {
+        "name": "Viral Content",
+        "icon": "https://img.icons8.com/fluency/48/hashtag-large.png"
+    },
+    {
+        "name": "Audience Targeting",
+        "icon": "https://img.icons8.com/ultraviolet/48/crowd.png"
+    },
+    {
+        "name": "Social Analytics",
+        "icon": "https://img.icons8.com/color/48/analytics.png"
+    }
+]
